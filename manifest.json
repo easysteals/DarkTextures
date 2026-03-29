@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Roblox Account Manager",
+    "version": "1.0.0",
+    "description": "Manage your Roblox accounts efficiently",
+    "permissions": ["cookies", "activeTab"],
+    "host_permissions": ["*://*.roblox.com/*"],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon.png"
+    }
+}
